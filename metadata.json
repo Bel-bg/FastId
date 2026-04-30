@@ -1,0 +1,6 @@
+{
+  "name": "FastID",
+  "description": "Générateur professionnel de Certificat d'Identification Personnelle (FastID) avec aperçu interactif et export PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

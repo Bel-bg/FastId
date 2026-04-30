@@ -1,0 +1,163 @@
+.politique-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  font-family: system-ui, sans-serif;
+  color: #334155;
+}
+
+.politique-navbar {
+  height: 64px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.politique-back-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: none;
+  color: #64748b;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.politique-back-btn:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.politique-container {
+  max-width: 2000px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  display: flex;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.politique-main-content {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.politique-sidebar {
+  width: 320px;
+  position: sticky;
+  top: 100px;
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.politique-header {
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.politique-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.politique-subtitle {
+  color: #64748b;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.politique-section {
+  margin-bottom: 2.5rem;
+}
+
+.politique-section-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.politique-text {
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.politique-sidebar-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 1.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.politique-alert-box {
+  background-color: #fee2e2;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-bottom: 2rem;
+}
+
+.politique-alert-text {
+  color: #991b1b;
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* FAQ Item Styles */
+.faq-item {
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+  padding: 1rem 0;
+}
+
+.faq-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  color: var(--text-dark, #0f172a);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.faq-answer {
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+  color: var(--text-light, #64748b);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
